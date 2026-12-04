@@ -9,6 +9,11 @@ nav a{
   text-align:center;
 }
 
+p{
+  font-size:XX-large; 
+  align-items:left;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
 /* Challenge 7: Make the font for all elements Arial */
 *{
   font-family:Arial;
@@ -35,9 +40,25 @@ nav:a hover{
   font-size: 24pt;
   color:blue;
 }
-h1{
+.container{
   display:flex;
   flex-direction:column;
-  text-align: right;
-  overflow-wrap:break-word;
+  align-items:center;
+}
+
+#arch{
+  display:flex;
+  flex-direction:column;
+  align-items:left;
+
+}
+
+#arch p{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end; /*Positions paragraphs to the right side of the screen*/
+
+  
+
+
 }
