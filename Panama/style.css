@@ -40,28 +40,36 @@ nav:a hover{
   font-size: 24pt;
   color:blue;
 }
+
 .container{
   display:flex;
   flex-direction:column;
   align-items:center;
 }
 
-#arch {
+#arch{
   display:flex;
-  flex-direction:column;
+  flex-direction:row;
   align-items:left;
-  flex:1;
-  border:red; 
-
-
+  border-style:solid;
+  height:150px;
+  width: 150;
 }
+
+#arch2{
+  display:flex;
+  flex-direction:row;
+  flex-wrap:wrap;
+  align-items:left; 
+  border-style:solid;
+  height:150px;
+  width:150px;
+}
+
 
 #arch p{
   display:flex;
   flex-direction:column;
   align-items:flex-end; /*Positions paragraphs to the right side of the screen*/
-
-  
-
 
 }
