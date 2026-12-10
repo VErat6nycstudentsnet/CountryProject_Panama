@@ -46,10 +46,13 @@ nav:a hover{
   align-items:center;
 }
 
-#arch{
+#arch {
   display:flex;
   flex-direction:column;
   align-items:left;
+  flex:1;
+  border:red; 
+
 
 }
 
