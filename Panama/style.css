@@ -1,6 +1,17 @@
-nav{
-  padding:5px
+.nav{
+  padding:5px;
+ display:block;
+ color:black;
+   padding: 8px 16px;
+   border-bottom: 2px solid;
 }
+nav{
+  border-bottom: 2px solid;
+color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
 nav a{
   color:black;
   margin:0 10px 0 10px;
@@ -8,6 +19,15 @@ nav a{
   width:20%;
   text-align:center;
 }
+
+
+.nav a hover{
+  border-bottom: 2px solid black;
+  color:rgb(0, 0, 0);
+  background-color: rgb(0, 0, 0);
+  font-weight: bold;
+}
+
 
 p{
   font-size:XX-large; 
@@ -21,16 +41,11 @@ p{
 /* Challenge 8: Remove the underline for all hyperlinks */
 a{
   text-decoration:none;
-}
-/* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
-nav:a hover{
-  border-bottom: 2px solid black;
+    color: rgb(255, 255, 255);
+  background-color: rgb(255, 255, 255);
+  font-weight: bold;
 }
 /* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
-.banner{
-  background-color:rgb(1, 90, 102);
-  color:white;
-}
 .banner{
   background-color:rgb(1, 90, 102);
   color:white;
@@ -49,27 +64,21 @@ nav:a hover{
 
 #arch{
   display:flex;
-  flex-direction:row;
+  flex-direction:column;
   align-items:left;
   border-style:solid;
-  height:150px;
-  width: 150;
 }
 
-#arch2{
+#arch h1{
   display:flex;
   flex-direction:row;
-  flex-wrap:wrap;
-  align-items:left; 
-  border-style:solid;
-  height:150px;
-  width:150px;
+  align-items:center; /*Positions paragraphs to the right side of the screen*/
+ font-size:medium;
 }
 
-
-#arch p{
-  display:flex;
-  flex-direction:column;
-  align-items:flex-end; /*Positions paragraphs to the right side of the screen*/
-
+p.gallery-item {
+  border: 2px solid #333;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
 }
